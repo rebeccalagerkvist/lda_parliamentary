@@ -1,0 +1,34 @@
+# Chains of the period models (modeling/17_generate_period_explorer.py, which builds the explorer page from this file and word_clouds.csv): sessions and motions = the bin's sessions and modeled motions; share = mean topic proportion over the bin's modeled motions; found = other seed models the topic is found in; link_to_next = cosine with the matched topic of the next bin over the shared words
+chain,chain_name,bin,sessions,motions,topic,topic_name,share,found,of,link_to_next
+1,Förskola (Preschool),1,1985/86–1993/94,3467,1,"Universitetsorter, medicin och vård",0.0699,4,4,0.1340
+1,Förskola (Preschool),2,1994/95–2005/06,3062,8,"Förskola och mobbning",0.1253,4,4,0.9010
+1,Förskola (Preschool),3,2006/07–2013/14,2122,1,Barnomsorg på obekväm tid,0.1037,4,4,0.8660
+1,Förskola (Preschool),4,2014/15–2025/26,2278,5,"Förskola och särskilt stöd",0.2376,4,4,
+2,Friskolor (Independent schools),1,1985/86–1993/94,3467,2,"Skolans ansvar, statsbidrag och friskolor",0.1144,1,4,0.7700
+2,Friskolor (Independent schools),2,1994/95–2005/06,3062,4,Friskolor och kommuner,0.0986,4,4,0.9160
+2,Friskolor (Independent schools),3,2006/07–2013/14,2122,7,"Friskolor och kommunal kostnad",0.1063,3,4,0.0970
+2,Friskolor (Independent schools),4,2014/15–2025/26,2278,2,Budgetmotioner: universitet och forskning,0.0196,4,4,
+3,Studiestöd (Student aid),1,1985/86–1993/94,3467,3,Regional högskoleutbyggnad,0.2015,4,4,0.4530
+3,Studiestöd (Student aid),2,1994/95–2005/06,3062,7,Studiestöd och studiemedel,0.1214,4,4,0.9250
+3,Studiestöd (Student aid),3,2006/07–2013/14,2122,5,Studiestöd och fribelopp,0.1147,4,4,0.4610
+3,Studiestöd (Student aid),4,2014/15–2025/26,2278,4,Budgetmotioner: studiestöd,0.0334,2,4,
+4,Lärarutbildning (Teacher education),1,1985/86–1993/94,3467,4,Lärare och lärarutbildning,0.1007,2,4,0.7450
+4,Lärarutbildning (Teacher education),2,1994/95–2005/06,3062,3,"Läraryrket, lärarutbildning och vård",0.0653,3,4,0.1140
+4,Lärarutbildning (Teacher education),3,2006/07–2013/14,2122,4,"Hemkunskap, konsument och kost",0.0511,2,4,0.1130
+4,Lärarutbildning (Teacher education),4,2014/15–2025/26,2278,8,Djurförsök och försvar,0.0134,0,4,
+5,Forskning (Research),1,1985/86–1993/94,3467,5,Forskning och högskoleresurser,0.2269,4,4,0.9570
+5,Forskning (Research),2,1994/95–2005/06,3062,5,"Forskning och forskarutbildning",0.2038,4,4,0.9340
+5,Forskning (Research),3,2006/07–2013/14,2122,8,Forskning och regionala högskolor,0.1352,4,4,0.9040
+5,Forskning (Research),4,2014/15–2025/26,2278,3,"Forskning, innovation och lärosäten",0.2149,4,4,
+6,Samhälle och värderingar (Society and values),1,1985/86–1993/94,3467,6,"Skolämnen, språk och läroplan",0.0748,2,4,0.4440
+6,Samhälle och värderingar (Society and values),2,1994/95–2005/06,3062,1,"Regioner, språk och invandrare",0.1367,0,4,0.6480
+6,Samhälle och värderingar (Society and values),3,2006/07–2013/14,2122,3,"Medicin, läkarutbildning och hälsa",0.1629,0,4,0.7340
+6,Samhälle och värderingar (Society and values),4,2014/15–2025/26,2278,7,"Demokrati, mänskliga rättigheter och värdegrund",0.1652,4,4,
+7,Yrkes- och vuxenutbildning (Vocational and adult education),1,1985/86–1993/94,3467,7,Vuxenutbildning och folkbildning,0.0617,4,4,0.4970
+7,Yrkes- och vuxenutbildning (Vocational and adult education),2,1994/95–2005/06,3062,6,"Gymnasieskola, YH och lärlingar",0.0833,2,4,0.7480
+7,Yrkes- och vuxenutbildning (Vocational and adult education),3,2006/07–2013/14,2122,6,"Vuxenutbildning, YH och arbetsmarknad",0.1333,1,4,0.7530
+7,Yrkes- och vuxenutbildning (Vocational and adult education),4,2014/15–2025/26,2278,6,"Arbetsmarknad och vuxenutbildning",0.1252,2,4,
+8,Betyg och central kontroll (Grades and central control),1,1985/86–1993/94,3467,8,"Betyg, ordning och mobbning",0.1500,4,4,0.9330
+8,Betyg och central kontroll (Grades and central control),2,1994/95–2005/06,3062,2,"Grundskola, betyg, idrott och skollag",0.1656,3,4,0.9450
+8,Betyg och central kontroll (Grades and central control),3,2006/07–2013/14,2122,2,"Betyg, läroplaner och nationella prov",0.1927,4,4,0.9110
+8,Betyg och central kontroll (Grades and central control),4,2014/15–2025/26,2278,1,"Betyg, nationella prov och undervisning",0.1907,4,4,
